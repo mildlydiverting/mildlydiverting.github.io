@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }} · {{ site.author }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta name="color-scheme" content="light dark">
+  <script>try{var t=localStorage.getItem('md_theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/theme-toggle.js" defer></script>
+</head>
+<body>
+  <header class="site-header wrapper repel">
+    <a class="site-name" href="{{ site.home }}">mildlydiverting</a>
+    <div id="theme-toggle"></div>
+  </header>
+
+  <main>
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer wrapper repel">
+    <p class="h-card">Made by <a class="p-name u-url" href="{{ site.home }}" rel="me">{{ site.author }}</a></p>
+    <p><a href="https://github.com/mildlydiverting">More on GitHub</a></p>
+  </footer>
+</body>
+</html>

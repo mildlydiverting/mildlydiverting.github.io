@@ -1,0 +1,38 @@
+---
+layout: base.njk
+---
+<div class="intro wrapper flow">
+  <h1>{{ site.title }}</h1>
+  <p class="lede">Things I’ve made for looking at pictures, finding books and poking at are.na. They’re free, they’re a bit homemade, and most of them run right here in your browser.</p>
+</div>
+
+{%- for section in sections %}
+<section class="section wrapper flow" aria-labelledby="{{ section.title | slugify }}">
+  <h2 id="{{ section.title | slugify }}">{% if section.url %}<a href="{{ section.url }}">{{ section.title }}</a>{% else %}{{ section.title }}{% endif %}</h2>
+  {%- if section.description %}
+  <p class="section-description">{{ section.description }}{% if section.source %} <a href="{{ section.source }}">Source on GitHub</a>{% endif %}</p>
+  {%- endif %}
+  <ul class="auto-grid" role="list">
+  {%- for project in section.projects %}
+    {%- set image = project.image or (project.slug | projectImage) %}
+    <li>
+      <article class="project flow">
+        {%- if image %}
+        <img class="project-image" src="{{ image }}" width="1600" height="900" alt="" loading="lazy" decoding="async">
+        {%- else %}
+        <div class="project-image" aria-hidden="true"></div>
+        {%- endif %}
+        {%- if project.kind %}
+        <p class="kicker">{{ project.kind }}</p>
+        {%- endif %}
+        <h3><a href="{{ project.url }}">{{ project.title }}</a></h3>
+        <p>{{ project.description }}</p>
+        {%- if project.source and project.source != project.url %}
+        <p class="source"><a href="{{ project.source }}">Source on GitHub</a></p>
+        {%- endif %}
+      </article>
+    </li>
+  {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

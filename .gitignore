@@ -1,0 +1,25 @@
+# ─── Node / Eleventy ─────────────────────────────────────────────────────────
+node_modules/
+_site/
+.cache/
+npm-debug.log*
+
+# ─── macOS ───────────────────────────────────────────────────────────────────
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ─── Editors ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+
+# ─── Secrets ─────────────────────────────────────────────────────────────────
+.env
+.env.*
+
+# ─── Local links (Dropbox assets, dev-notes vault) ──────────────────────────
+_assets
+_notes

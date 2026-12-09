@@ -1,0 +1,55 @@
+/*
+  Tokens — from the mildlydiverting.com design system
+  (md-design-system/src/demo-assets/tokens.css).
+
+  Colours use light-dark(): first value light, second dark. Which one applies
+  is set by color-scheme in main.css — the visitor's system setting by
+  default, or [data-theme] when they choose one with the theme switcher.
+*/
+:root {
+  /* Colour */
+  --color-bg: light-dark(#ffffff, #171a1e);
+  --color-text: light-dark(#000000, #e6eaf0);
+  --color-text-muted: light-dark(#54524f, #b4b8bd);
+  --color-surface: light-dark(#dfe0e1, #2a2d31);
+  --color-placeholder: light-dark(#f4f4f4, #202327);
+  --color-divider: light-dark(#a8a6a1, #4f5358);
+  --color-accent: #bd463b;
+  --color-on-accent: #ffffff;
+  --color-accent-text: light-dark(#bd463b, #e36460);
+  --color-accent-text-hover: light-dark(#862f27, #ee8a80);
+  --color-hover-fill: color-mix(in srgb, var(--color-text) 8%, transparent);
+  --shadow-md: 0 3px 10px light-dark(rgb(0 0 0 / 0.14), rgb(0 0 0 / 0.45));
+
+  /* Type */
+  --font-base: "Karla", system-ui, sans-serif;
+  --weight-body: 400;
+  --weight-heading: 700;
+  --text-h1: clamp(2.25rem, 1.5rem + 3vw, 3.5rem);
+  --text-h2: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  --text-h3: 1.25rem;
+  --text-lede: 1.3125rem;
+  --text-body: 1.125rem;
+  --text-small: 1rem;
+  --text-kicker: 0.875rem;
+  --leading: 1.55;
+  --leading-tight: 1.12;
+  --tracking-heading: -0.015em;
+  --tracking-kicker: 0.1em;
+
+  /* Space */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-s: 0.75rem;
+  --space-m: 1.5rem;
+  --space-l: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+  --space-xl: clamp(2.5rem, 1.5rem + 5vw, 5rem);
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+
+  /* Layout */
+  --wrapper: 75rem;
+  --measure: 38rem;
+  --card-min: 20rem;
+  --radius: 0;
+  --rule: 1px;
+}

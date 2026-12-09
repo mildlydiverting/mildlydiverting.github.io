@@ -1,0 +1,169 @@
+/* mildlydiverting.github.io — CUBE CSS. Values come from tokens.css. */
+
+/* ─── Reset (after Andy Bell's modern CSS reset) ─────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+html { text-size-adjust: none; -webkit-text-size-adjust: none; }
+body, h1, h2, h3, p, ul { margin: 0; }
+:where(ul[role="list"]) { list-style: none; padding: 0; }
+body { min-block-size: 100vh; line-height: var(--leading); }
+h1, h2, h3 { line-height: var(--leading-tight); text-wrap: balance; }
+p { text-wrap: pretty; }
+img { display: block; max-inline-size: 100%; }
+button { font: inherit; }
+
+/* ─── Global ─────────────────────────────────────────────────────────────── */
+:root { color-scheme: light dark; }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-base);
+  font-size: var(--text-body);
+  font-weight: var(--weight-body);
+}
+
+h1, h2, h3 { font-weight: var(--weight-heading); letter-spacing: var(--tracking-heading); }
+h1 { font-size: var(--text-h1); }
+h2 { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); }
+
+a {
+  color: var(--color-accent-text);
+  text-decoration-thickness: var(--rule);
+  text-underline-offset: 0.15em;
+}
+a:hover { color: var(--color-accent-text-hover); }
+:focus-visible { outline: 2px solid var(--color-accent-text); outline-offset: 2px; }
+
+/* ─── Composition ────────────────────────────────────────────────────────── */
+.wrapper {
+  inline-size: min(100% - 2 * var(--gutter), var(--wrapper));
+  margin-inline: auto;
+}
+
+.flow > * + * { margin-block-start: var(--flow-space, 1em); }
+
+.auto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-min)), 1fr));
+  gap: var(--space-xl) var(--space-l);
+}
+
+.repel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-s);
+}
+
+/* ─── Blocks ─────────────────────────────────────────────────────────────── */
+.site-header { padding-block: var(--space-m); }
+
+.site-name {
+  color: var(--color-text);
+  font-weight: var(--weight-heading);
+  text-decoration: none;
+}
+.site-name:hover { color: var(--color-accent-text); }
+
+.intro {
+  --flow-space: var(--space-m);
+  padding-block: var(--space-xl);
+}
+.intro > * { max-inline-size: var(--measure); }
+.lede { font-size: var(--text-lede); color: var(--color-text-muted); }
+
+.section { --flow-space: var(--space-s); }
+.section + .section { margin-block-start: var(--space-xl); }
+.section h2 a { color: inherit; text-decoration: none; }
+.section h2 a:hover { color: var(--color-accent-text); text-decoration: underline; }
+.section-description { max-inline-size: var(--measure); color: var(--color-text-muted); }
+.section .auto-grid { margin-block-start: var(--space-l); }
+
+/* A project card. The heading link covers the whole card, so the image is
+   clickable too; the source link sits above it. */
+.project {
+  --flow-space: var(--space-xs);
+  position: relative;
+}
+.project-image {
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--color-placeholder);
+  border: var(--rule) solid var(--color-surface);
+  border-radius: var(--radius);
+  margin-block-end: var(--space-s);
+}
+.project:has(h3 a:hover) .project-image { border-color: var(--color-text); }
+.project h3 a { color: inherit; text-decoration: none; }
+.project h3 a::after { content: ""; position: absolute; inset: 0; }
+.project h3 a:hover { color: var(--color-accent-text); }
+.project p { font-size: var(--text-small); color: var(--color-text-muted); }
+.project .source { position: relative; z-index: 1; }
+.project .source a { color: var(--color-accent-text); }
+
+.kicker {
+  font-size: var(--text-kicker);
+  letter-spacing: var(--tracking-kicker);
+  text-transform: uppercase;
+}
+
+.site-footer {
+  margin-block-start: var(--space-xl);
+  padding-block: var(--space-m) var(--space-l);
+  border-block-start: var(--rule) solid var(--color-divider);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+.site-footer a { color: inherit; }
+.site-footer a:hover { color: var(--color-accent-text); }
+
+/* Theme switcher — built by js/theme-toggle.js, so it only appears with JS. */
+.theme-toggle { position: relative; }
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  block-size: 2.25rem;
+  padding-inline: var(--space-xs);
+  border: var(--rule) solid transparent;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+}
+.theme-toggle-btn:hover { background: var(--color-hover-fill); }
+.theme-toggle-btn[aria-expanded="true"] { border-color: var(--color-divider); }
+.theme-toggle-menu {
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-start: calc(100% + var(--space-2xs));
+  z-index: 2;
+  min-inline-size: 10rem;
+  padding-block: var(--space-2xs);
+  background: var(--color-bg);
+  border: var(--rule) solid var(--color-divider);
+  box-shadow: var(--shadow-md);
+}
+.theme-toggle-menu button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  inline-size: 100%;
+  padding: var(--space-xs) var(--space-s);
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  font-size: var(--text-small);
+  text-align: start;
+  cursor: pointer;
+}
+.theme-toggle-menu button:is(:hover, :focus-visible) { background: var(--color-hover-fill); outline: none; }
+.theme-toggle-menu .tick { inline-size: 1rem; block-size: 1rem; flex: none; color: var(--color-accent-text); visibility: hidden; }
+.theme-toggle-menu [aria-checked="true"] .tick { visibility: visible; }
+.theme-toggle-menu hr { margin-block: var(--space-2xs); border: 0; border-block-start: var(--rule) solid var(--color-divider); }
