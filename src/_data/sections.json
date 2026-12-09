@@ -58,8 +58,8 @@
         "kind": "Reading list",
         "title": "Contemporary art reading list",
         "description": "Books, artists, films and websites recommended in r/ContemporaryArt threads. Each one notes who suggested it and why, and is scored by how often it comes up.",
-        "url": "https://mildlydiverting.github.io/dt-readinglist/",
-        "source": "https://github.com/mildlydiverting/dt-readinglist"
+        "url": "https://mildlydiverting.github.io/reading-list/",
+        "source": "https://github.com/mildlydiverting/reading-list"
       },
       {
         "slug": "books-mcp",
