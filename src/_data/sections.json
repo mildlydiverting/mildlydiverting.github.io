@@ -25,14 +25,14 @@
         "title": "Palette",
         "description": "Pulls colour palettes from a channel’s images, names the colours and exports them.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-palette.html",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-palette.jpg"
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-palette-2.jpg"
       },
       {
         "slug": "arena-merge",
         "title": "Merge",
         "description": "Copies every block from one channel into another, with a dry run first. Needs a write token.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-merge.html",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-merge.png"
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-merge-v2-blue.png"
       },
       {
         "slug": "arena-palimpsest",
