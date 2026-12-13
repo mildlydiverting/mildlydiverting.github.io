@@ -32,7 +32,7 @@
         "title": "Merge",
         "description": "Copies every block from one channel into another, with a dry run first. Needs a write token.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-merge.html",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-merge-v2-blue.png"
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-merge-v2-blue.jpg"
       },
       {
         "slug": "arena-palimpsest",
