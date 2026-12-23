@@ -1,31 +1,40 @@
 [
   {
     "title": "Are.na toolkit",
-    "description": "Small single-page tools for are.na. No accounts, no backend: everything runs in your browser.",
+    "description": "Small single-page tools for are.na, some playful, some practical.",
     "url": "https://mildlydiverting.github.io/are.na-toolkit/",
     "source": "https://github.com/mildlydiverting/are.na-toolkit",
     "projects": [
       {
         "slug": "arena-hypernormalisation",
         "title": "Hypernormalisation",
-        "description": "Turns an are.na channel into full-screen intertitle slides, with an optional soundtrack. For ambient displays, or staring into the void.",
+        "description": "Turns an are.na channel into full-screen Adam Curtis intertitle slides, with an optional soundtrack. For ambient displays, or staring into the void.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-hypernormalisation.html",
+        "source": "https://github.com/mildlydiverting/are.na-toolkit/tree/main/arena-hypernormalisation",
         "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-hypernormalisation3.jpg"
       },
       {
-        "slug": "arena-picks",
-        "title": "Picks",
-        "description": "A random-block browser for rediscovering things you saved and forgot about.",
-        "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-picks.html",
-        "source": "https://github.com/mildlydiverting/are.na-picks",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-picks.jpg"
+        "slug": "arena-midwintering",
+        "title": "Midwintering",
+        "description": "A little reflective experience for the changing year, to help you find and share glimmers of hope.",
+        "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-midwintering.html",
+        "source": "https://github.com/mildlydiverting/are.na-toolkit/tree/main/arena-midwintering",
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-midwintering-wide.jpg"
       },
       {
         "slug": "arena-palette",
         "title": "Palette",
-        "description": "Pulls colour palettes from a channel’s images, names the colours and exports them.",
+        "description": "Pulls colour palettes from a channel’s images, names the colours and allows you to export them.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-palette.html",
         "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-palette-2.jpg"
+      },
+      {
+        "slug": "arena-picks",
+        "title": "Picks",
+        "description": "A random-block engine for rediscovering things you saved and forgot about (and for finding surprising combinations).",
+        "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-picks.html",
+        "source": "https://github.com/mildlydiverting/are.na-picks",
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-picks.jpg"
       },
       {
         "slug": "arena-merge",
@@ -66,14 +75,16 @@
         "kind": "MCP server",
         "title": "Books and citations",
         "description": "Lets an AI assistant look up books and authors in free catalogues such as Open Library and the Library of Congress, and write citations in several styles.",
-        "url": "https://github.com/mildlydiverting/md-books-mcp"
+        "url": "https://github.com/mildlydiverting/md-books-mcp",
+        "source": "https://github.com/mildlydiverting/md-books-mcp"
       },
       {
         "slug": "art-mcp",
         "kind": "MCP server",
         "title": "Art collections",
         "description": "Lets an AI assistant search the open-access collections of about twenty museums and archives, including the Met, the Rijksmuseum, the National Gallery and the V&A.",
-        "url": "https://github.com/mildlydiverting/art-mcp"
+        "url": "https://github.com/mildlydiverting/art-mcp",
+        "source": "https://github.com/mildlydiverting/art-mcp"
       }
     ]
   }
