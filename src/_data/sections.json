@@ -11,7 +11,7 @@
         "description": "Turns an are.na channel into full-screen Adam Curtis intertitle slides, with an optional soundtrack. For ambient displays, or staring into the void.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-hypernormalisation.html",
         "source": "https://github.com/mildlydiverting/are.na-toolkit/tree/main/arena-hypernormalisation",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-hypernormalisation3.jpg"
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/images/arena-hypernormalisation3.jpg"
       },
       {
         "slug": "arena-midwintering",
@@ -19,14 +19,14 @@
         "description": "A little reflective experience for the changing year, to help you find and share glimmers of hope.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-midwintering.html",
         "source": "https://github.com/mildlydiverting/are.na-toolkit/tree/main/arena-midwintering",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-midwintering-wide.jpg"
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/images/arena-midwintering-wide.jpg"
       },
       {
         "slug": "arena-palette",
         "title": "Palette",
         "description": "Pulls colour palettes from a channel’s images, names the colours and allows you to export them.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-palette.html",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-palette-2.jpg"
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/images/arena-palette-2.jpg"
       },
       {
         "slug": "arena-picks",
@@ -41,21 +41,21 @@
         "title": "Merge",
         "description": "Copies every block from one channel into another, with a dry run first. Needs a write token.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-merge.html",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-merge-v2-blue.jpg"
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/images/arena-merge-v2-blue.jpg"
       },
       {
         "slug": "arena-palimpsest",
         "title": "Palimpsest",
         "description": "Shows everything are.na knows about a block, including custom metadata, which you can edit on blocks you own.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-palimpsest.html",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-palimpsest-preview.jpg"
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/images/arena-palimpsest-preview.jpg"
       },
       {
         "slug": "arena-duplicate-finder",
         "title": "Duplicate Finder",
         "description": "Finds blocks you’ve saved more than once and merges them onto the one you keep. Needs a write token.",
         "url": "https://mildlydiverting.github.io/are.na-toolkit/arena-duplicate-finder.html",
-        "image": "https://mildlydiverting.github.io/are.na-toolkit/arena-duplicate-finder-preview.jpg"
+        "image": "https://mildlydiverting.github.io/are.na-toolkit/images/arena-duplicate-finder-preview.jpg"
       }
     ]
   },
