@@ -68,7 +68,8 @@
         "title": "Contemporary art reading list",
         "description": "Books, artists, films and websites recommended in r/ContemporaryArt threads. Each one notes who suggested it and why, and is scored by how often it comes up.",
         "url": "https://mildlydiverting.github.io/reading-list/",
-        "source": "https://github.com/mildlydiverting/reading-list"
+        "source": "https://github.com/mildlydiverting/reading-list",
+        "image": "https://mildlydiverting.github.io/images/weiden-magdalen-reading.jpg"
       },
       {
         "slug": "books-mcp",
@@ -76,7 +77,8 @@
         "title": "Books and citations",
         "description": "Lets an AI assistant look up books and authors in free catalogues such as Open Library and the Library of Congress, and write citations in several styles.",
         "url": "https://github.com/mildlydiverting/md-books-mcp",
-        "source": "https://github.com/mildlydiverting/md-books-mcp"
+        "source": "https://github.com/mildlydiverting/md-books-mcp",
+        "image": "https://mildlydiverting.github.io/images/card-catalog.jpg"
       },
       {
         "slug": "art-mcp",
@@ -84,7 +86,8 @@
         "title": "Art collections",
         "description": "Lets an AI assistant search the open-access collections of about twenty museums and archives, including the Met, the Rijksmuseum, the National Gallery and the V&A.",
         "url": "https://github.com/mildlydiverting/art-mcp",
-        "source": "https://github.com/mildlydiverting/art-mcp"
+        "source": "https://github.com/mildlydiverting/art-mcp",
+        "image": "https://mildlydiverting.github.io/images/eniac.jpg"
       }
     ]
   }
